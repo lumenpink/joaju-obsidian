@@ -36,3 +36,7 @@ Ative o plugin em **Configurações > Opções da Comunidade > Joaju Live Previe
 ---
 
 Feito com dedicação • [Apache-2.0](LICENSE)
+
+---
+
+Mantido por [lumen.pink](https://lumen.pink) sob o perfil transfeminista **Lilya**.

@@ -1,0 +1,14 @@
+{
+  "abstract": "Projeto joaju-obsidian governado conforme a norma técnica GOST.",
+  "schema_version": 1,
+  "site_type": "library",
+  "slug": "joaju-obsidian",
+  "summary": "Módulo joaju-obsidian do ecossistema Joaju",
+  "tagline": "Repositório joaju-obsidian",
+  "tags": [
+    "gost",
+    "rust",
+    "joaju"
+  ],
+  "title": "joaju-obsidian"
+}
